@@ -59,6 +59,15 @@
       "download": "https://github.com/XoopsLanguages/english-Reference/releases/download/latest/english-Reference-core-2.7.4.zip",
       "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/english-Reference/master/manifest.json"
     },
+    "2.7.5": {
+      "lifecycle": "active",
+      "coverage": 100.0,
+      "provided": 3357,
+      "required": 3357,
+      "updated": "2026-12-19",
+      "download": "https://github.com/XoopsLanguages/english-Reference/releases/download/latest/english-Reference-core-2.7.5.zip",
+      "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/english-Reference/master/manifest.json"
+    },
     "2.8.0": {
       "lifecycle": "active",
       "coverage": 0.0,
