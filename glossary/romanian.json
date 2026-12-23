@@ -1,0 +1,78 @@
+{
+    "blocks": [
+        "Blocuri"
+    ],
+    "categories": [
+        "Categorii"
+    ],
+    "category": [
+        "Categorie",
+        "Categorie:"
+    ],
+    "clone": [
+        "Clonează",
+        "Clonare"
+    ],
+    "database": [
+        "Bază de date"
+    ],
+    "delete": [
+        "Șterge",
+        "Ștergere",
+        "Ștergeți"
+    ],
+    "description": [
+        "Descriere"
+    ],
+    "group": [
+        "Grup"
+    ],
+    "groups": [
+        "Grupuri"
+    ],
+    "module": [
+        "Modul"
+    ],
+    "modules": [
+        "Module",
+        "Module:"
+    ],
+    "online": [
+        "Online",
+        "Online!"
+    ],
+    "permissions": [
+        "Permisiuni"
+    ],
+    "preferences": [
+        "Preferințe",
+        "Preferences"
+    ],
+    "published": [
+        "Publicat"
+    ],
+    "save": [
+        "Salvează",
+        "Salvați"
+    ],
+    "search": [
+        "Caută",
+        "Căutare"
+    ],
+    "status": [
+        "Stare"
+    ],
+    "templates": [
+        "Șabloane"
+    ],
+    "title": [
+        "Titlu"
+    ],
+    "upload": [
+        "Încarcă",
+        "Încărcare:"
+    ],
+    "weight": [
+        "Greutate"
+    ]
+}

@@ -1,0 +1,75 @@
+{
+    "blocks": [
+        "Blokken"
+    ],
+    "categories": [
+        "Categorieën"
+    ],
+    "category": [
+        "Categorie",
+        "Categorie:"
+    ],
+    "clone": [
+        "Klonen",
+        "Kloon"
+    ],
+    "database": [
+        "Database"
+    ],
+    "delete": [
+        "Verwijderen"
+    ],
+    "description": [
+        "Beschrijving"
+    ],
+    "group": [
+        "Groep"
+    ],
+    "groups": [
+        "Groepen"
+    ],
+    "module": [
+        "-module",
+        "Module"
+    ],
+    "modules": [
+        "Modules",
+        "Modules:"
+    ],
+    "online": [
+        "Online",
+        "Online!"
+    ],
+    "permissions": [
+        "Machtigingen"
+    ],
+    "preferences": [
+        "Voorkeuren",
+        "Preferences"
+    ],
+    "published": [
+        "Geplaatst"
+    ],
+    "save": [
+        "Opslaan"
+    ],
+    "search": [
+        "Zoeken"
+    ],
+    "status": [
+        "Status"
+    ],
+    "templates": [
+        "Sjablonen"
+    ],
+    "title": [
+        "Titel"
+    ],
+    "upload": [
+        "Uploaden",
+        "Uploaden:"
+    ],
+    "weight": [
+        "Gewicht"
+    ]
+}

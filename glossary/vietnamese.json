@@ -1,0 +1,80 @@
+{
+    "blocks": [
+        "Khối"
+    ],
+    "categories": [
+        "Chuyên mục"
+    ],
+    "category": [
+        "Danh mục",
+        "Danh mục:",
+        "Chuyên mục"
+    ],
+    "clone": [
+        "Nhân bản"
+    ],
+    "database": [
+        "Cơ sở dữ liệu"
+    ],
+    "delete": [
+        "Xóa"
+    ],
+    "description": [
+        "Mô tả"
+    ],
+    "group": [
+        "Nhóm"
+    ],
+    "groups": [
+        "Nhóm"
+    ],
+    "module": [
+        "Mô-đun",
+        "mô-đun"
+    ],
+    "modules": [
+        "Mô-đun",
+        "Module",
+        "Mô-đun:"
+    ],
+    "online": [
+        "Trực tuyến",
+        "Trực tuyến!"
+    ],
+    "permissions": [
+        "Quyền",
+        "Cho phép"
+    ],
+    "preferences": [
+        "Tùy chọn",
+        "Preferences"
+    ],
+    "published": [
+        "Đã đăng"
+    ],
+    "save": [
+        "Lưu"
+    ],
+    "search": [
+        "Tìm kiếm"
+    ],
+    "status": [
+        "Trạng thái"
+    ],
+    "templates": [
+        "Mẫu",
+        "Mẫu giao diện",
+        "Khung mẫu"
+    ],
+    "title": [
+        "Tiêu đề"
+    ],
+    "upload": [
+        "Tải lên",
+        "Tải lên:"
+    ],
+    "weight": [
+        "Thứ tự",
+        "Trọng số"
+    ]
+}

@@ -1,0 +1,73 @@
+{
+    "blocks": [
+        "Bloques"
+    ],
+    "categories": [
+        "Categorías"
+    ],
+    "category": [
+        "Categoría",
+        "Categoría:"
+    ],
+    "clone": [
+        "Clonar"
+    ],
+    "database": [
+        "Base de datos"
+    ],
+    "delete": [
+        "Eliminar"
+    ],
+    "description": [
+        "Descripción"
+    ],
+    "group": [
+        "Grupo"
+    ],
+    "groups": [
+        "Grupos"
+    ],
+    "module": [
+        "Módulo"
+    ],
+    "modules": [
+        "Módulos",
+        "Módulos:"
+    ],
+    "online": [
+        "En línea",
+        "¡Conectado!"
+    ],
+    "permissions": [
+        "Permisos"
+    ],
+    "preferences": [
+        "Preferencias"
+    ],
+    "published": [
+        "Publicado"
+    ],
+    "save": [
+        "Guardar",
+        "GUARDAR"
+    ],
+    "search": [
+        "Buscar"
+    ],
+    "status": [
+        "Estado"
+    ],
+    "templates": [
+        "Plantillas"
+    ],
+    "title": [
+        "Título"
+    ],
+    "upload": [
+        "Subir",
+        "Cargar:"
+    ],
+    "weight": [
+        "Peso"
+    ]
+}

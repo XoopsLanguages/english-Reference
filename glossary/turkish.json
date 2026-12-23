@@ -1,0 +1,73 @@
+{
+    "blocks": [
+        "Bloklar"
+    ],
+    "categories": [
+        "Kategoriler"
+    ],
+    "category": [
+        "Kategori",
+        "Kategori:"
+    ],
+    "clone": [
+        "Kopyala"
+    ],
+    "database": [
+        "Veritabanı"
+    ],
+    "delete": [
+        "Sil"
+    ],
+    "description": [
+        "Açıklama"
+    ],
+    "group": [
+        "Grup"
+    ],
+    "groups": [
+        "Gruplar"
+    ],
+    "module": [
+        "Modül"
+    ],
+    "modules": [
+        "Modüller",
+        "Modüller:"
+    ],
+    "online": [
+        "Çevrimiçi",
+        "Çevrimiçi!"
+    ],
+    "permissions": [
+        "İzinler"
+    ],
+    "preferences": [
+        "Tercihler",
+        "Preferences"
+    ],
+    "published": [
+        "Yayınlandı"
+    ],
+    "save": [
+        "Kaydet"
+    ],
+    "search": [
+        "Ara"
+    ],
+    "status": [
+        "Durum"
+    ],
+    "templates": [
+        "Şablonlar"
+    ],
+    "title": [
+        "Başlık"
+    ],
+    "upload": [
+        "Yükle",
+        "Yükle:"
+    ],
+    "weight": [
+        "Ağırlık"
+    ]
+}

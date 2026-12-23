@@ -1,0 +1,75 @@
+{
+    "blocks": [
+        "區塊"
+    ],
+    "categories": [
+        "類別"
+    ],
+    "category": [
+        "類別",
+        "類別：",
+        "分類"
+    ],
+    "clone": [
+        "複製"
+    ],
+    "database": [
+        "資料庫"
+    ],
+    "delete": [
+        "刪除"
+    ],
+    "description": [
+        "描述"
+    ],
+    "group": [
+        "群組"
+    ],
+    "groups": [
+        "群組"
+    ],
+    "module": [
+        "模組"
+    ],
+    "modules": [
+        "模組",
+        "模組："
+    ],
+    "online": [
+        "在線上",
+        "在線！",
+        "線上"
+    ],
+    "permissions": [
+        "權限"
+    ],
+    "preferences": [
+        "偏好設定"
+    ],
+    "published": [
+        "發佈日期"
+    ],
+    "save": [
+        "儲存"
+    ],
+    "search": [
+        "搜尋"
+    ],
+    "status": [
+        "狀態"
+    ],
+    "templates": [
+        "模板",
+        "樣板"
+    ],
+    "title": [
+        "標題"
+    ],
+    "upload": [
+        "上傳",
+        "上傳："
+    ],
+    "weight": [
+        "權重"
+    ]
+}

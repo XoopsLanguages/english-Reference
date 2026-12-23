@@ -1,0 +1,77 @@
+{
+    "blocks": [
+        "Bloky"
+    ],
+    "categories": [
+        "Kategorie"
+    ],
+    "category": [
+        "Kategorie",
+        "Kategorie:"
+    ],
+    "clone": [
+        "Klonovat"
+    ],
+    "database": [
+        "Databáze"
+    ],
+    "delete": [
+        "Smazat"
+    ],
+    "description": [
+        "Popis"
+    ],
+    "group": [
+        "Skupina"
+    ],
+    "groups": [
+        "Skupiny"
+    ],
+    "module": [
+        "Modul"
+    ],
+    "modules": [
+        "Moduly",
+        "Moduly:"
+    ],
+    "online": [
+        "Online",
+        "Online!"
+    ],
+    "permissions": [
+        "Oprávnění"
+    ],
+    "preferences": [
+        "Předvolby",
+        "Preference",
+        "Preferences"
+    ],
+    "published": [
+        "Publikováno"
+    ],
+    "save": [
+        "Uložit"
+    ],
+    "search": [
+        "Hledat",
+        "Vyhledávání"
+    ],
+    "status": [
+        "Stav"
+    ],
+    "templates": [
+        "Šablony"
+    ],
+    "title": [
+        "Název",
+        "Titulek",
+        "Titul"
+    ],
+    "upload": [
+        "Nahrát",
+        "Nahrát:"
+    ],
+    "weight": [
+        "Váha"
+    ]
+}

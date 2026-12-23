@@ -1,0 +1,76 @@
+{
+    "blocks": [
+        "Blokker"
+    ],
+    "categories": [
+        "Kategorier"
+    ],
+    "category": [
+        "Kategori",
+        "Kategori:"
+    ],
+    "clone": [
+        "Klon"
+    ],
+    "database": [
+        "Database"
+    ],
+    "delete": [
+        "Slett"
+    ],
+    "description": [
+        "Beskrivelse"
+    ],
+    "group": [
+        "Gruppe"
+    ],
+    "groups": [
+        "Grupper"
+    ],
+    "module": [
+        "Modul"
+    ],
+    "modules": [
+        "Moduler",
+        "Moduler:"
+    ],
+    "online": [
+        "Pålogget",
+        "Pålogget!",
+        "Nett"
+    ],
+    "permissions": [
+        "Tillatelser"
+    ],
+    "preferences": [
+        "Innstillinger",
+        "Preferanser",
+        "Preferences"
+    ],
+    "published": [
+        "Publisert"
+    ],
+    "save": [
+        "Lagre"
+    ],
+    "search": [
+        "Søk"
+    ],
+    "status": [
+        "Status"
+    ],
+    "templates": [
+        "Maler"
+    ],
+    "title": [
+        "Tittel"
+    ],
+    "upload": [
+        "Last opp",
+        "Last opp:"
+    ],
+    "weight": [
+        "Vegt",
+        "Vekt"
+    ]
+}

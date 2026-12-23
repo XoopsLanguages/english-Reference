@@ -1,0 +1,78 @@
+{
+    "blocks": [
+        "Blokke"
+    ],
+    "categories": [
+        "Kategorier"
+    ],
+    "category": [
+        "Kategori",
+        "Kategori:"
+    ],
+    "clone": [
+        "Klon",
+        "kopier"
+    ],
+    "database": [
+        "Database"
+    ],
+    "delete": [
+        "Slet"
+    ],
+    "description": [
+        "Beskrivelse",
+        "Profilemodulet er til styring af brugerdefinerede brugerprofil felter."
+    ],
+    "group": [
+        "Gruppe"
+    ],
+    "groups": [
+        "Grupper"
+    ],
+    "module": [
+        "Modul",
+        "modul"
+    ],
+    "modules": [
+        "Moduler",
+        "Moduler:"
+    ],
+    "online": [
+        "Online",
+        "Online!"
+    ],
+    "permissions": [
+        "Tilladelser"
+    ],
+    "preferences": [
+        "Indstillinger",
+        "Præferencer",
+        "Preferences"
+    ],
+    "published": [
+        "Publiceret"
+    ],
+    "save": [
+        "Gem"
+    ],
+    "search": [
+        "Søg"
+    ],
+    "status": [
+        "Status:",
+        "Status"
+    ],
+    "templates": [
+        "Skabeloner"
+    ],
+    "title": [
+        "Titel"
+    ],
+    "upload": [
+        "Upload",
+        "Upload:"
+    ],
+    "weight": [
+        "Vægt"
+    ]
+}

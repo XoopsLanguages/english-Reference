@@ -1,0 +1,76 @@
+{
+    "blocks": [
+        "Blokovi"
+    ],
+    "categories": [
+        "Kategorije"
+    ],
+    "category": [
+        "Kategorija",
+        "Kategorija:"
+    ],
+    "clone": [
+        "Kloniraj"
+    ],
+    "database": [
+        "Baza podataka"
+    ],
+    "delete": [
+        "Obriši",
+        "Izbriši"
+    ],
+    "description": [
+        "Opis"
+    ],
+    "group": [
+        "Grupa"
+    ],
+    "groups": [
+        "Grupe"
+    ],
+    "module": [
+        "Modul"
+    ],
+    "modules": [
+        "Moduli",
+        "Moduli :"
+    ],
+    "online": [
+        "Online",
+        "Online!"
+    ],
+    "permissions": [
+        "Dozvole"
+    ],
+    "preferences": [
+        "Postavke",
+        "Preferences"
+    ],
+    "published": [
+        "Objavljeno"
+    ],
+    "save": [
+        "Sačuvaj"
+    ],
+    "search": [
+        "Traži",
+        "Pretraži"
+    ],
+    "status": [
+        "Status"
+    ],
+    "templates": [
+        "Šabloni"
+    ],
+    "title": [
+        "Naslov"
+    ],
+    "upload": [
+        "Učitaj",
+        "Prenesi",
+        "Upload:"
+    ],
+    "weight": [
+        "Težina"
+    ]
+}

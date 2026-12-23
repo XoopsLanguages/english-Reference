@@ -1,0 +1,78 @@
+{
+    "blocks": [
+        "Blöcke"
+    ],
+    "categories": [
+        "Kategorien"
+    ],
+    "category": [
+        "Kategorie",
+        "Kategorie:"
+    ],
+    "clone": [
+        "Klonen"
+    ],
+    "database": [
+        "Datenbank",
+        "Database"
+    ],
+    "delete": [
+        "Löschen"
+    ],
+    "description": [
+        "Beschreibung"
+    ],
+    "group": [
+        "Gruppe"
+    ],
+    "groups": [
+        "Gruppen",
+        "Benutzergruppen"
+    ],
+    "module": [
+        "Modul"
+    ],
+    "modules": [
+        "Module",
+        "Module: "
+    ],
+    "online": [
+        "Online",
+        "Online!"
+    ],
+    "permissions": [
+        "Berechtigungen"
+    ],
+    "preferences": [
+        "Einstellungen"
+    ],
+    "published": [
+        "Veröffentlicht"
+    ],
+    "save": [
+        "Speichern",
+        "SPEICHERN"
+    ],
+    "search": [
+        "Suche",
+        "Suchen"
+    ],
+    "status": [
+        "Status:",
+        "Status"
+    ],
+    "templates": [
+        "Vorlagen",
+        "Templates"
+    ],
+    "title": [
+        "Titel"
+    ],
+    "upload": [
+        "Hochladen",
+        "Hochladen:"
+    ],
+    "weight": [
+        "Gewichtung"
+    ]
+}

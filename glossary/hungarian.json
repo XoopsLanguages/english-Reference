@@ -1,0 +1,76 @@
+{
+    "blocks": [
+        "Blokkok"
+    ],
+    "categories": [
+        "Kategóriák"
+    ],
+    "category": [
+        "Kategória",
+        "Kategória:"
+    ],
+    "clone": [
+        "Klónozás",
+        "Klónoz"
+    ],
+    "database": [
+        "Adatbázis"
+    ],
+    "delete": [
+        "Törlés",
+        "Törölje"
+    ],
+    "description": [
+        "Leírás"
+    ],
+    "group": [
+        "Csoport"
+    ],
+    "groups": [
+        "Csoportok"
+    ],
+    "module": [
+        "Modul"
+    ],
+    "modules": [
+        "Modulok",
+        "Modulok :"
+    ],
+    "online": [
+        "Online",
+        "Online!"
+    ],
+    "permissions": [
+        "Jogosultságok"
+    ],
+    "preferences": [
+        "Beállítások",
+        "Tulajdonságok",
+        "Preferences"
+    ],
+    "published": [
+        "Közzétéve"
+    ],
+    "save": [
+        "Mentés"
+    ],
+    "search": [
+        "Keresés"
+    ],
+    "status": [
+        "Állapot"
+    ],
+    "templates": [
+        "Sablonok"
+    ],
+    "title": [
+        "Cím"
+    ],
+    "upload": [
+        "Feltöltés",
+        "Feltöltés:"
+    ],
+    "weight": [
+        "Súly"
+    ]
+}

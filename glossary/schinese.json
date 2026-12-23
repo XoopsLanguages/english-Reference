@@ -1,0 +1,77 @@
+{
+    "blocks": [
+        "栏目",
+        "区块",
+        "块"
+    ],
+    "categories": [
+        "分类"
+    ],
+    "category": [
+        "分类",
+        "类别："
+    ],
+    "clone": [
+        "克隆"
+    ],
+    "database": [
+        "数据库"
+    ],
+    "delete": [
+        "删除"
+    ],
+    "description": [
+        "描述"
+    ],
+    "group": [
+        "组"
+    ],
+    "groups": [
+        "组",
+        "群组"
+    ],
+    "module": [
+        "模块"
+    ],
+    "modules": [
+        "模块",
+        "模块："
+    ],
+    "online": [
+        "在线",
+        "在线!"
+    ],
+    "permissions": [
+        "权限"
+    ],
+    "preferences": [
+        "首选项",
+        "偏好设置",
+        "Preferences"
+    ],
+    "published": [
+        "已发布"
+    ],
+    "save": [
+        "保存"
+    ],
+    "search": [
+        "搜索"
+    ],
+    "status": [
+        "状态"
+    ],
+    "templates": [
+        "模板"
+    ],
+    "title": [
+        "标题"
+    ],
+    "upload": [
+        "上传",
+        "上传："
+    ],
+    "weight": [
+        "权重"
+    ]
+}

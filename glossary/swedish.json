@@ -1,0 +1,76 @@
+{
+    "blocks": [
+        "Block"
+    ],
+    "categories": [
+        "Kategorier"
+    ],
+    "category": [
+        "Kategori",
+        "Kategori:"
+    ],
+    "clone": [
+        "Klona"
+    ],
+    "database": [
+        "Databas"
+    ],
+    "delete": [
+        "Radera",
+        "Ta bort"
+    ],
+    "description": [
+        "Beskrivning"
+    ],
+    "group": [
+        "Grupp"
+    ],
+    "groups": [
+        "Grupper"
+    ],
+    "module": [
+        "Modul"
+    ],
+    "modules": [
+        "Moduler",
+        "Moduler:"
+    ],
+    "online": [
+        "Online",
+        "Online!"
+    ],
+    "permissions": [
+        "Behörigheter",
+        "Rättigheter"
+    ],
+    "preferences": [
+        "Inställningar",
+        "Preferences"
+    ],
+    "published": [
+        "Publicerad"
+    ],
+    "save": [
+        "Spara"
+    ],
+    "search": [
+        "Sök"
+    ],
+    "status": [
+        "Status"
+    ],
+    "templates": [
+        "Mallar"
+    ],
+    "title": [
+        "Titel",
+        "Rubrik"
+    ],
+    "upload": [
+        "Ladda upp",
+        "Ladda upp:"
+    ],
+    "weight": [
+        "Vikt"
+    ]
+}

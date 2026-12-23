@@ -1,0 +1,76 @@
+{
+    "blocks": [
+        "Blok"
+    ],
+    "categories": [
+        "Kategori"
+    ],
+    "category": [
+        "Kategori",
+        "Kategori:"
+    ],
+    "clone": [
+        "Klon"
+    ],
+    "database": [
+        "Pangkalan Data"
+    ],
+    "delete": [
+        "Padam"
+    ],
+    "description": [
+        "Penerangan",
+        "Keterangan"
+    ],
+    "group": [
+        "Kumpulan"
+    ],
+    "groups": [
+        "Kumpulan"
+    ],
+    "module": [
+        "Modul"
+    ],
+    "modules": [
+        "Modul",
+        "Modul :"
+    ],
+    "online": [
+        "Dalam Talian",
+        "Dalam talian!",
+        "Dalam talian"
+    ],
+    "permissions": [
+        "Kebenaran"
+    ],
+    "preferences": [
+        "Keutamaan",
+        "Preferences"
+    ],
+    "published": [
+        "Diterbitkan"
+    ],
+    "save": [
+        "Simpan",
+        "Jimat"
+    ],
+    "search": [
+        "Cari"
+    ],
+    "status": [
+        "Status"
+    ],
+    "templates": [
+        "Templat"
+    ],
+    "title": [
+        "Tajuk"
+    ],
+    "upload": [
+        "Muat Naik",
+        "Muat naik:"
+    ],
+    "weight": [
+        "Berat"
+    ]
+}

@@ -1,0 +1,76 @@
+{
+    "blocks": [
+        "Blocs"
+    ],
+    "categories": [
+        "Categories"
+    ],
+    "category": [
+        "Categoria",
+        "Categoria:"
+    ],
+    "clone": [
+        "Clona",
+        "Clonar"
+    ],
+    "database": [
+        "Base de dades"
+    ],
+    "delete": [
+        "Elimina",
+        "Eliminar",
+        "Esborrar"
+    ],
+    "description": [
+        "Descripció"
+    ],
+    "group": [
+        "Grup"
+    ],
+    "groups": [
+        "Grups"
+    ],
+    "module": [
+        "Mòdul"
+    ],
+    "modules": [
+        "Mòduls",
+        "Mòduls:"
+    ],
+    "online": [
+        "En línia",
+        "En línia!"
+    ],
+    "permissions": [
+        "Permisos"
+    ],
+    "preferences": [
+        "Preferències",
+        "Preferences"
+    ],
+    "published": [
+        "Publicat"
+    ],
+    "save": [
+        "Desa"
+    ],
+    "search": [
+        "Cerca"
+    ],
+    "status": [
+        "Estat"
+    ],
+    "templates": [
+        "Plantilles"
+    ],
+    "title": [
+        "Títol"
+    ],
+    "upload": [
+        "Puja",
+        "Carrega:"
+    ],
+    "weight": [
+        "Pes"
+    ]
+}

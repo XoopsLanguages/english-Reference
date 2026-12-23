@@ -1,0 +1,79 @@
+{
+    "blocks": [
+        "Lohkot"
+    ],
+    "categories": [
+        "Kategoriat"
+    ],
+    "category": [
+        "Kategoria",
+        "Luokka:",
+        "Luokka"
+    ],
+    "clone": [
+        "Kloonaa",
+        "Kopio"
+    ],
+    "database": [
+        "Tietokanta"
+    ],
+    "delete": [
+        "Poista"
+    ],
+    "description": [
+        "Kuvaus"
+    ],
+    "group": [
+        "Ryhmä"
+    ],
+    "groups": [
+        "Ryhmät"
+    ],
+    "module": [
+        "Moduuli"
+    ],
+    "modules": [
+        "Moduulit",
+        "Moduulit :"
+    ],
+    "online": [
+        "Verkossa",
+        "Online!"
+    ],
+    "permissions": [
+        "Oikeudet"
+    ],
+    "preferences": [
+        "Asetukset",
+        "Preferences"
+    ],
+    "published": [
+        "Julkaistu"
+    ],
+    "save": [
+        "Tallenna"
+    ],
+    "search": [
+        "Etsi",
+        "Hae",
+        "Haku"
+    ],
+    "status": [
+        "Tila"
+    ],
+    "templates": [
+        "Mallipohjat",
+        "Mallit"
+    ],
+    "title": [
+        "Otsikko"
+    ],
+    "upload": [
+        "Lataa",
+        "Lataa palvelimelle",
+        "Lähetä:"
+    ],
+    "weight": [
+        "Paino"
+    ]
+}
