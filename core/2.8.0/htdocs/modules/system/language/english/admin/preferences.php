@@ -55,8 +55,12 @@ define('_MD_AM_SESSNAME', 'Session name');
 define('_MD_AM_SESSNAMEDSC', "The name of session (Valid only when 'use custom session' is enabled)");
 define('_MD_AM_SESSEXPIRE', 'Session expiration');
 define('_MD_AM_SESSEXPIREDSC', "Maximum duration of session idle time in minutes (Valid only when 'use custom session' is enabled.)");
+// 2.7.0
 define('_MD_AM_SESSSAMESITE', 'Session cookie SameSite');
 define('_MD_AM_SESSSAMESITE_DSC', 'SameSite attribute for the session cookie. Use "None" only when needed; it requires Secure=true in modern browsers.');
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
 define('_MD_AM_SESSSECURE', 'Session cookie Secure');
 define('_MD_AM_SESSSECURE_DSC', 'When enabled, the session cookie is only sent over HTTPS. If SameSite=None is selected, this will be forced on.');
 define('_MD_AM_BANNERS', 'Activate Banners?');
@@ -190,8 +194,11 @@ define('_MD_AM_SSLLINK', 'URL where SSL login page is located');
 define('_MD_AM_SSLLINKDSC', '');
 // added for mailer
 define('_MD_AM_MAILER', 'Email Setup');
-define('_MD_AM_MAILER_MAIL', '');
-define('_MD_AM_MAILER_SENDMAIL', '');
+define('_MD_AM_MAILER_MAIL', 'PHP mail()');
+define('_MD_AM_MAILER_SENDMAIL', 'sendmail');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
 define('_MD_AM_MAILER_', '');
 define('_MD_AM_MAILFROM', 'FROM address');
 define('_MD_AM_MAILFROMDESC', '');
@@ -274,11 +281,14 @@ define('_MD_AM_LDAP_VERSION_DESC', 'The LDAP Version protocol : 2 or 3');
 define('_MD_AM_LDAP_USERS_BYPASS', 'Users allowed to bypass LDAP authentication');
 define('_MD_AM_LDAP_USERS_BYPASS_DESC', 'Users to be authenticated with native XOOPS method');
 define('_MD_AM_LDAP_USETLS', ' Use TLS connection');
+define('_MD_AM_LDAP_USETLS_DESC', 'Use a TLS (Transport Layer Security) connection. TLS use standard 389 port number<BR>' . ' and the LDAP version must be set to 3.');
+
 define('_MD_AM_LDAP_LOGINLDAP_ATTR', 'LDAP Attribute use to search the user');
 define('_MD_AM_LDAP_LOGINLDAP_ATTR_D', 'When Login name use in the DN option is set to yes, must correspond to the login name XOOPS');
 define('_MD_AM_LDAP_LOGINNAME_ASDN', 'Login name use in the DN');
 define('_MD_AM_LDAP_LOGINNAME_ASDN_D', 'The XOOPS login name is used in the LDAP DN (eg : uid=<loginname>,dc=xoops,dc=org)<br>The entry is directly read in the LDAP Server without search');
 define('_MD_AM_LDAP_FILTER_PERSON', 'The search filter LDAP query to find user');
+define('_MD_AM_LDAP_FILTER_PERSON_DESC', "Special LDAP Filter to find user. @@loginname@@ is replace by the user's login name<br> MUST BE BLANK IF YOU DON'T KNOW WHAT YOU DO' !" . '<br>Ex : (&(objectclass=person)(samaccountname=@@loginname@@)) for AD' . '<br>Ex : (&(objectclass=inetOrgPerson)(uid=@@loginname@@)) for LDAP');
 define('_MD_AM_LDAP_DOMAIN_NAME', 'The domain name');
 define('_MD_AM_LDAP_DOMAIN_NAME_DESC', 'Windows domain name. for ADS and NT Server only');
 define('_MD_AM_LDAP_PROVIS', 'Automatic XOOPS account provisionning');
@@ -307,10 +317,6 @@ define('_AM_SYSTEM_PREFERENCES_SETTINGS', 'System Module Settings');
 define('_MD_AM_SENDMAIL_NOT_FOUND', 'Sendmail binary not found. Please check your server configuration.');
 define('_MD_AM_SENDMAIL_HELP_MISSING_BIN', 'No valid sendmail-compatible binary was detected. Install an MTA (e.g. Postfix, msmtp) or switch to SMTP in Preferences.');
 
-//2.7.1 backfilled translations
-define('_MD_AM_LDAP_USETLS_DESC', 'Use a TLS (Transport Layer Security) connection. TLS use standard 389 port number<BR>' . ' and the LDAP version must be set to 3.');
-define('_MD_AM_LDAP_FILTER_PERSON_DESC', "Special LDAP Filter to find user. @@loginname@@ is replace by the user's login name<br> MUST BE BLANK IF YOU DON'T KNOW WHAT YOU DO' !" . '<br>Ex : (&(objectclass=person)(samaccountname=@@loginname@@)) for AD' . '<br>Ex : (&(objectclass=inetOrgPerson)(uid=@@loginname@@)) for LDAP');
-
 // 2.7.3
 define('_MD_AM_ONLINETRACKING', 'Track who is online?');
 define('_MD_AM_ONLINETRACKINGDSC', 'Records each visitor in the online table so the "Who is Online" block and the online list can report member and guest counts. Costs a couple of small queries per page view. Turn this off if you do not need those figures - the block will then show nothing rather than wrong numbers.');
@@ -320,3 +326,27 @@ define('_MD_AM_TWOFACTORMODE', 'Two-factor authentication');
 define('_MD_AM_TWOFACTORMODEDSC', 'Off pauses every second-factor challenge while keeping each member\'s enrolment. Optional lets members enrol an authenticator app or e-mail codes, and challenges members who have enrolled.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Off (paused)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Optional');
+
+// 2.7.4 Editors (SCEditor)
+define('_MD_AM_EDITORS', 'Editors');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'SCEditor toolbar buttons');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'Buttons shown in the SCEditor toolbar. They keep their standard order and grouping; deselect a button to hide it. The mp3 button only appears while the mp3 extension is on in the textsanitizer config.php (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'SCEditor plugins');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Optional SCEditor plugins to load: autosave (restores unsent text), autoyoutube (turns pasted YouTube links into videos), plaintext (paste as plain text), undo (undo/redo history).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Enable emoticons in SCEditor?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Shows the emoticon button and turns smiley codes into images while typing. The smileys come from System > Smilies.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Allow resizing SCEditor?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Lets users drag the lower edge to resize the editor.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'Grow SCEditor with its content?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Makes the editor taller automatically as the text grows.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Enable spellcheck in SCEditor?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Uses the browser spellchecker while typing.');
+define('_MD_AM_SCEDITOR_WIDTH', 'SCEditor width');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Default width, for example 100% or 600px. A module that sets its own width keeps it.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'SCEditor height');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Default height, for example 400px. A module that sets its own height keeps it.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'SCEditor image drop category');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'ID of the image category that receives images dropped or pasted into the editor (see System > Images). 0 turns this off. Only logged-in users who may upload to that category can drop images.');
+
+// 2.8.0
+define('_MD_AM_MODULE_THEME_SITE', '— Site default —');

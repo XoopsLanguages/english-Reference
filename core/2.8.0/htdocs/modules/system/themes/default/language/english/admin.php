@@ -36,6 +36,7 @@ define('_OXYGEN_CENSOR', 'Word Censoring Options');
 define('_OXYGEN_SEARCH', 'Search Options');
 define('_OXYGEN_MAILER', 'Email Setup');
 define('_OXYGEN_AUTHENTICATION', 'Authentication Options');
+define('_OXYGEN_EDITORS', 'Editors');
 define('_OXYGEN_MODULESETTINGS', 'System Module Settings');
 //Add for styles name
 define('_OXYGEN_SILVER', 'Silver');
@@ -56,4 +57,9 @@ define('_OXYGEN_HELP_DESC_3', 'If you need more help and information to using XO
 
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Composer Packages');
+define('_OXYGEN_DARK_MODE', 'Dark mode');
+
+//2.7.5
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'No published security advisory covers an installed version (checked with Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Advisory check unavailable.');
 
