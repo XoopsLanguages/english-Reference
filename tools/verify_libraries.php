@@ -3,7 +3,8 @@
 declare(strict_types=1);
 
 /*
- * Checks a language pack's library files against the English ones:
+ * Checks a language pack's library files against the English ones of that library version,
+ * as tagged in english-Reference (<library>-<version>, such as xmf-1.6.0):
  * same files and constants, same %s/%d order, same leading and trailing space,
  * UTF-8 without BOM, valid PHP.
  *
@@ -57,6 +58,30 @@ function languageFiles(string $versionFolder): array
     return $files;
 }
 
+/**
+ * Writes the English files of one library version, as they were at its tag, below $target.
+ * Later changes on master therefore can't block the release of another language.
+ */
+function extractTagged(string $reference, string $library, string $version, string $target): bool
+{
+    $git = 'git -C ' . escapeshellarg($reference) . ' ';
+    $spec = "$library-$version";
+    exec($git . 'ls-tree -r --name-only ' . escapeshellarg("refs/tags/$spec") . ' -- ' . escapeshellarg("libraries/$library/$version") . ' 2>&1', $paths, $status);
+    if ($status !== 0 || $paths === []) {
+        return false;
+    }
+    foreach ($paths as $path) {
+        $content = shell_exec($git . 'show ' . escapeshellarg("refs/tags/$spec:$path"));
+        $file = "$target/$path";
+        if (!is_dir(dirname($file)) && !mkdir(dirname($file), 0o777, true)) {
+            return false;
+        }
+        file_put_contents($file, (string) $content);
+    }
+
+    return true;
+}
+
 /** @return list<string> */
 function compare(string $englishFile, string $translatedFile): array
 {
@@ -100,12 +125,17 @@ if ($argc < 3) {
 $reference = rtrim($argv[1], '/\\');
 $problems = [];
 $checked = 0;
+$tagged = sys_get_temp_dir() . '/xoops-english-' . bin2hex(random_bytes(6));
 foreach (array_slice($argv, 2) as $pack) {
     $pack = rtrim($pack, '/\\');
     $name = basename((string) realpath($pack));
     foreach (glob("$pack/libraries/*/*", GLOB_ONLYDIR) ?: [] as $versionFolder) {
         $library = basename(dirname($versionFolder)) . '/' . basename($versionFolder);
-        $english = languageFiles("$reference/libraries/$library");
+        if (!extractTagged($reference, basename(dirname($versionFolder)), basename($versionFolder), $tagged)) {
+            $problems[] = "$name $library: english-Reference has no tag for these English files";
+            continue;
+        }
+        $english = languageFiles("$tagged/libraries/$library");
         $translated = languageFiles($versionFolder);
         if ($english === []) {
             $problems[] = "$name $library: no English files";
