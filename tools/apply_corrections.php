@@ -174,7 +174,7 @@ function targets(string $folder, string $code, string $language, string $module,
  *
  * @param array<mixed> $item
  *
- * @return array{state: string, note: string, current: string|null, text?: string} the text is the one that was written
+ * @return array{state: string, note: string, current: string|null, text?: string, pack?: array{string, string, string}} the text is the one that was written
  */
 function correct(array $item, string $reference, string $repository, string $language, string $code, string $version): array
 {
@@ -193,6 +193,7 @@ function correct(array $item, string $reference, string $repository, string $lan
     $folder  = "$repository/core/$version/htdocs$part";
     $source  = "$reference/core/$version/htdocs$part/language/english/$file.php";
     $english = null;
+    $pack    = ['core', '', $version];
     if (is_file($source)) {
         $english = readTexts((string) file_get_contents($source))['texts'][''][$key]['value'] ?? null;
         if (null === $english) {
@@ -205,6 +206,7 @@ function correct(array $item, string $reference, string $repository, string $lan
         if ('' === $module || !is_string($moduleVersion) || 1 !== preg_match('/^\d[A-Za-z0-9.-]*$/D', $moduleVersion) || !is_dir($folder)) {
             return $bad('this repository does not have this file, or not this version of the module');
         }
+        $pack = ['modules', $module, $moduleVersion];
     }
     $files = targets($folder, $code, $language, $module, $file);
     if ([] === $files) {
@@ -272,7 +274,52 @@ function correct(array $item, string $reference, string $repository, string $lan
         $notes[] = 'the site had another version of this text: ' . shown($item['before']);
     }
 
-    return ['state' => $new ? 'added' : 'changed', 'note' => implode('; ', $notes), 'current' => $current, 'text' => $text];
+    return ['state' => $new ? 'added' : 'changed', 'note' => implode('; ', $notes), 'current' => $current, 'text' => $text, 'pack' => $pack];
+}
+
+/**
+ * Raises the revision of the changed packs in manifest.json. Without it, sites are not offered the new pack.
+ *
+ * Only the number changes, so that two pull requests of the same time fit together.
+ *
+ * @param list<array{string, string, string}> $packs type, component and version; the core has no component
+ */
+function raiseRevisions(string $repository, array $packs): void
+{
+    $path = "$repository/manifest.json";
+    $json = (string) file_get_contents($path);
+    foreach (array_unique($packs, SORT_REGULAR) as [$type, $component, $version]) {
+        $data  = json_decode($json, true, 512, JSON_THROW_ON_ERROR);
+        $entry = 'core' === $type ? $data['core'][$version] ?? null : $data['modules'][$component][$version] ?? null;
+        if (!is_array($entry)) {
+            throw new RuntimeException('manifest.json does not have this pack. Its revision needs a change by hand.');
+        }
+        // The entry in the file: its keys are searched one after the other, so that nothing else changes.
+        $position = 0;
+        foreach ('core' === $type ? ['core', $version] : ['modules', $component, $version] as $key) {
+            $position = strpos($json, json_encode($key, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . ': {', $position);
+            if (false === $position) {
+                throw new RuntimeException('manifest.json has an unknown form. Its revision needs a change by hand.');
+            }
+        }
+        $start = strpos($json, '{', $position) + 1;
+        $old   = (int) ($entry['revision'] ?? 1);
+        $new   = isset($entry['revision'])
+            ? substr($json, 0, $start) . preg_replace('/"revision":\s*\d+/', '"revision": ' . ($old + 1), substr($json, $start), 1)
+            : substr($json, 0, $start) . "\n      " . ('core' === $type ? '' : '  ') . '"revision": ' . ($old + 1) . ',' . substr($json, $start);
+        // Everything but this number must be as before.
+        $expected = $data;
+        if ('core' === $type) {
+            $expected['core'][$version]['revision'] = $old + 1;
+        } else {
+            $expected['modules'][$component][$version]['revision'] = $old + 1;
+        }
+        if (json_decode($new, true) != $expected) {
+            throw new RuntimeException('manifest.json has an unknown form. Its revision needs a change by hand.');
+        }
+        $json = $new;
+    }
+    file_put_contents($path, $json);
 }
 
 /** Names of people who want to be named. */
@@ -308,21 +355,32 @@ function report(string $reference, string $repository, string $body): string
         throw new RuntimeException('This repository has no language pack for this version of XOOPS.');
     }
     $rows   = '';
+    $packs  = [];
     $number = ['changed' => 0, 'added' => 0, 'known' => 0, 'refused' => 0];
     foreach ($data['texts'] as $item) {
         $item   = is_array($item) ? $item : [];
         $result = correct($item, $reference, $repository, $language, (string) ($manifest['code'] ?? ''), $version[1]);
         ++$number[$result['state']];
+        if (isset($result['pack'])) {
+            $packs[] = $result['pack'];
+        }
         $cell  = static fn (string $name): ?string => is_string($item[$name] ?? null) ? $item[$name] : null;
         $rows .= '| **' . $result['state'] . '**' . ('' === $result['note'] ? '' : ': ' . $result['note'])
             . ' | ' . shown(implode(' / ', array_filter([$cell('module'), $cell('file'), $cell('key')])))
             . ' | ' . shown($cell('english')) . ' | ' . shown($result['current']) . ' | ' . shown($result['text'] ?? $cell('text')) . " |\n";
     }
     $changes = $number['changed'] + $number['added'];
+    $note    = '';
+    try {
+        raiseRevisions($repository, $packs);
+    } catch (RuntimeException $exception) {
+        $note = '**' . $exception->getMessage() . "**\n\n"; // the texts are still good
+    }
 
     return "Language pack: $language, XOOPS $version[1]. "
         . "Changed: {$number['changed']}, added: {$number['added']}, already there: {$number['known']}, refused: {$number['refused']}.\n\n"
         . (true === ($data['machine'] ?? false) ? "**The sender says that some of these texts come from a machine translation.**\n\n" : '')
+        . $note
         . ($changes > 0 ? contributor($data['contributor'] ?? null, $repository) : '')
         . "| Result | Text | English | Before | New |\n|---|---|---|---|---|\n" . $rows;
 }
